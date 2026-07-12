@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+.coverage
+
+# Production
+.next/
+out/
+build/
+dist/
+
+# Misc
+.DS_Store
+*.pem
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Debug
+.next/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.prettier-ignore
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Docker
+.docker/
+
+# PM2
+ecosystem.config.js
+
+# Uploads
+public/uploads/
+
+# Database
+*.sqlite
+*.sqlite3
+
+# Redis
+*.rdb
+
+# Certificates
+*.pem
+*.key
+*.crt
